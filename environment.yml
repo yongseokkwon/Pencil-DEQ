@@ -1,0 +1,10 @@
+name: pencil-deq
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10.19
+  - pip
+  - pip:
+      - -r requirements.txt
